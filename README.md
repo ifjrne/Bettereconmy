@@ -4,19 +4,19 @@ BetterEconomy 是一個為 Purpur 伺服器設計的經濟插件，提供基本�
 
 ## 功能特色
 
-- 玩家餘額查詢
-- 管理員增減/設定玩家金額
-- 玩家間轉帳
-- 餘額排行榜
+ - /balance：查看自己的餘額 — 權限：`economy.balance.self`
+ - /balance <player>：查看指定玩家餘額 — 權限：`economy.balance.others`
+ - /baltop [page]：查看餘額排行榜 — 權限：`economy.baltop`
+ - /pay <player> <amount>：轉帳給其他玩家 — 權限：`economy.pay`
 - 交易歷史紀錄
 - 支援 SQLite / MySQL 儲存
-- 支援跨伺服器同步
-- 支援 Vault 與 PlaceholderAPI（如有安裝對應依賴）
-
-## 支援環境
-
-- Java: 25
-- Minecraft / Purpur: 26.1.2+
+ - /economy give <player> <amount>：增加玩家餘額 — 權限：`economy.admin.give`
+ - /economy take <player> <amount>：扣除玩家餘額 — 權限：`economy.admin.take`
+ - /economy set <player> <amount>：設定玩家餘額 — 權限：`economy.admin.set`
+ - /economy wipe：重置全服經濟資料 — 權限：`economy.admin.wipe`
+ - /economy confirm：確認 wipe 操作 — 權限：`economy.admin.wipe`
+ - /economy history <player> [page]：查看交易紀錄 — 權限：`economy.admin.history`
+ - /economy reload：重新載入設定檔 — 權限：`economy.admin.reload`
 - 伺服器核心: Purpur
 
 ## 安裝方式
